@@ -1,7 +1,6 @@
 .campo-form {
     display: flex;
     flex-direction: column;
-    align-items: flex-start;
     gap: 8px;
     border: none;
     padding: 0;

@@ -1,9 +1,11 @@
 import './titulo-formulario.estilos.css'
-
-export function TituloFormulario(props) {
-  return (
-    <h2 className='titulo-form'>
-      {props.children}
-    </h2>
-  )
+// props é um OBJETO
+// props.children
+export function TituloFormulario ({children}) {
+    return (
+      <h2 className='titulo-form'>
+        {children}
+      </h2>
+    )
 }
+  
